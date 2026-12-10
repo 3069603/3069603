@@ -12,10 +12,28 @@ body {
 
 hr { border: none; border-top: 1px solid #ddd; margin: 30px 0; }
 
+
 /* Header */
-.header { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
-.avatar { width: 120px; height: 120px; border-radius: 50%; object-fit: cover; }
-.bio { flex: 1; font-size: 1rem; }
+.header {
+    display: block;
+    overflow: auto;
+}
+
+.avatar {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    float: left;
+    margin: 0 20px 12px 0;
+    shape-outside: circle(50%);
+}
+
+.bio {
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
 
 /* Books */
 .books { display: flex; flex-direction: column; gap: 30px; }
