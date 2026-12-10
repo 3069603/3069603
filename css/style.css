@@ -32,8 +32,16 @@ hr { border: none; border-top: 1px solid #ddd; margin: 30px 0; }
 .bio {
     font-size: 1rem;
     line-height: 1.6;
+    text-align: justify;
+    text-indent: 0px;
+    hyphens: auto;
+    overflow-wrap: break-word;
 }
 
+.bio p {
+    margin-top: 0;
+    margin-bottom: 12px;
+}
 
 /* Books */
 .books { display: flex; flex-direction: column; gap: 30px; }
